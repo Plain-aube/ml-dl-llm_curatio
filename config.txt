@@ -1,0 +1,17 @@
+DOWNLOAD_DATASET = False
+DATASET_PATH = pathlib.Path("/kaggle/input/wikiart-art-movementsstyles")
+MODEL_PATH = pathlib.Path("/kaggle/input/models/plainaube/artclassifier-model/keras/default/1/artClassifier_model.keras")
+PERSIST_DIRECTORY = pathlib.Path("/kaggle/working/chroma_store")
+CHROMA_EXPORT_PATH = pathlib.Path("/kaggle/working/chroma_store.zip")
+OLLAMA_BASE_URL="http://localhost:11434"
+OLLAMA_MODEL_NAME="gemma4:e2b"
+RAG_MODEL_DIRECTORY = pathlib.Path("model/rag_model")
+IMAGE_RAG_DIRECTORY = pathlib.Path("chroma_db/image_index")
+
+# Streamlit Cloud 배포용 설정입니다.
+# IMAGE_RAG_ARCHIVE_URL에는 similarity_recommender.ipynb가 만든 model/image_index_streamlit.zip의 다운로드 URL을 넣으세요.
+IMAGE_RAG_ARCHIVE_URL = ""
+
+# 원본 이미지 42,000장을 서버에 올리지 않을 때, metadata의 relative_path를 공개 이미지 URL로 바꾸기 위한 base URL입니다.
+# 예: "https://raw.githubusercontent.com/user/repo/main/image_bank"
+PUBLIC_IMAGE_BASE_URL = ""
